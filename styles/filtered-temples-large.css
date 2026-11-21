@@ -27,6 +27,8 @@
     }
     nav{
         width: auto;
+        justify-self: stretch
+        ;
     }
     nav .open{
         width: auto;
