@@ -116,9 +116,9 @@ function createCards(temples){
         cardImage.setAttribute("loading", "lazy");
         cardImage.setAttribute("width", "400");
         cardImage.setAttribute("height", "250");
-        location.innerHTML = `<span>Location:</span> ${temple.location}`;
-        dedicated.innerHTML = `<span>Dedicated:</span> ${temple.dedicated}`;
-        area.innerHTML = `<span>Size:</span> ${temple.area}sq ft`;
+        location.innerHTML = `<span>Location:</span>  ${temple.location}`;
+        dedicated.innerHTML = `<span>Dedicated:</span>  ${temple.dedicated}`;
+        area.innerHTML = `<span>Size:</span>  ${temple.area}sq ft`;
         
         listContainer.appendChild(location);
         listContainer.appendChild(dedicated);

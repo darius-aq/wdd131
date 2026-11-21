@@ -1,8 +1,8 @@
 :root{
-    --primary-color: #e3c6ac;
-    --secondary-color: #262e3f;
-    --accent-color: #ed8a63;
-    --accent-color2: #845007;
+    --primary-color: #03045e;
+    --secondary-color: #1ea0cc;
+    --accent-color: #caf0f8;
+    --accent-color2: #fff;
     --font-page: "Roboto", sans-serif;
 }
 
@@ -13,6 +13,7 @@
 }
 body{
     font-family: var(--font-page);
+    background-color: var(--accent-color2);
 }
 
 header{
@@ -22,6 +23,7 @@ header{
     gap: 0.5rem;
     padding: 1.8rem 1.5rem;
     background-color: var(--primary-color);
+    border-bottom: 1rem solid var(--secondary-color);
 }
 
 .open{
@@ -29,10 +31,14 @@ header{
 }
 
 h1, header p{
-    color: var(--secondary-color);
-    font-size: 2rem;
+    color: var(--accent-color);
+    font-size: 2.5rem;
     font-weight: bold;
     /* padding: 0.7rem; */
+}
+
+h1{
+    color: var(--primary-color);
 }
 
 .open p{
@@ -47,16 +53,11 @@ h1, header p{
 
 
 #menu{
-    /* position: absolute;
-    top: 1.8rem;
-    right: 1.5rem;
-     */
-    
     font-size: 1.5rem;
     border: 0;
     background: none;
     background-color: var(--secondary-color);
-    color: #fff;
+    color: var(--accent-color2);
     font-weight: bold;
     padding: 0.92rem;
 }
@@ -106,6 +107,7 @@ nav a {
 
 nav a:hover{
     background-color: var(--accent-color);
+    color: var(--primary-color);
 }
 
 /* Toggle open */
@@ -142,20 +144,21 @@ main h1{
     position: relative;
     margin: 0.5rem;
     padding: 0.7rem;
-    text-align: center;
+    /* text-align: center; */
     border-radius: 1rem;
     background-color: var(--primary-color);
-    box-shadow: 0px 0px 3px 1px rgba(132 80 7 / 0.9);
+    box-shadow: 0px 0px 3px 1px rgba(0 0 0 / 0.9);
+    border: 2px solid var(--accent-color2);
 }
 
 .card-container:hover{
-    box-shadow: 0px 0px 12px 1px rgba(132 80 7 / 1); ;
+    box-shadow: 0px 0px 12px 1px rgba(0 0 0 / 1); ;
 }
 
 .card-container h2{
     position: absolute;
     background-color: var(--primary-color);
-    color: var(--secondary-color);
+    color: var(--accent-color);
     border-radius: 1rem 0;
     padding: 0.7rem;
     font-size: 1rem;
@@ -169,18 +172,36 @@ main h1{
     min-width: 100px;
     object-fit: cover;
     border-radius: 1rem;
+    margin-bottom: 1rem;
 }
 
 .card-container li{
-    padding: 0.3rem;
+    border-left: 3px solid var(--accent-color);
+    padding: 0.3rem 0.5rem;
+    margin: 0.8rem 0.4rem;
     list-style-type: none;
+    color: var(--accent-color2);
+    font-size: 0.8rem;
 }
+
+
+.card-container ul{
+    border-top: 2px solid var(--accent-color2);
+    margin: 0.5rem;
+    padding: 0.5rem 0;
+}
+
+.card-container span{
+    font-weight: 900;
+    font-size: 0.9rem;
+}
+
 
 
 
 footer{
     background-color: var(--primary-color);
-    color: var(--secondary-color);
+    color: var(--accent-color);
     text-align: center;
     font-family: var(--font-page);
     font-size: 1.1rem;
