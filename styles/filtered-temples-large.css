@@ -2,11 +2,20 @@
     main{
         max-width: 100%;
     }
+
+    .open{
+        grid-template-columns: 1fr 4fr;
+    }
+    
+    .open p{
+        display: inline;
+    }
+
     nav ul{
         flex-direction: row;
         /* justify-content: space-around; */
     }
-    #menu{
+    .menu-container{
         display: none;
         gap: 0
     }
@@ -15,5 +24,11 @@
     }
     nav li{
         flex: 1;
+    }
+    nav{
+        width: auto;
+    }
+    nav .open{
+        width: auto;
     }
 }

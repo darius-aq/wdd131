@@ -18,19 +18,21 @@
     <header>
         <p>Temple Album</p>
         <nav class="navigation">
-            <button id="menu" aria-label="open menu"></button>
             <ul>
-                <li><a href="#" class="active">Home</a></li>
-                <li><a href="#">Old</a></li>
-                <li><a href="#">New</a></li>
-                <li><a href="#">Large</a></li>
-                <li><a href="#">Small</a></li>
+                <li class="menu-container"><button id="menu" aria-label="open menu"></button></li>
+                <li><a id="home" href="#" class="active navElement">Home</a></li>
+                <li><a id="old" href="#" class="navElement">Old</a></li>
+                <li><a id="new" href="#" class="navElement">New</a></li>
+                <li><a id="large" href="#" class="navElement">Large</a></li>
+                <li><a id="small" href="#" class="navElement">Small</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <h1>Home</h1>
-        
+        <h1 id="filter-title">Home</h1>
+        <div id="gallery-container">
+            
+        </div>
     </main>
     <footer>
         <p>&copy; <span id="currentyear"></span> 🗻 Darius Arocutipa 🗻 Peru </p>

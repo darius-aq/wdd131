@@ -90,3 +90,97 @@ const temples = [
     imageUrl: "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/indianapolis-indiana/2018/400x250/Indianapolis-Indiana-Temple04.jpg",
   }
 ];
+
+// Element Creator
+function createEl(tag, className, idName){
+    let element = document.createElement(tag)
+    if(className) element.classList.add(className);
+    if(idName) element.setAttribute("id", idName);
+    return element; 
+};
+
+function createCards(temples){
+    document.querySelector("#gallery-container").innerHTML = ""
+    temples.forEach(temple => {
+        const cardContainer = createEl("picture", "card-container", "card-container")
+        const cardTitle = createEl("h2");
+        const cardImage = createEl("img");
+        const listContainer = createEl("ul")
+        const location = createEl("li");
+        const dedicated = createEl("li");
+        const area = createEl("li");
+        
+        cardTitle.textContent = temple.templeName;
+        cardImage.setAttribute("src", temple.imageUrl);
+        cardImage.setAttribute("alt", temple.templeName);
+        cardImage.setAttribute("loading", "lazy");
+        cardImage.setAttribute("width", "400");
+        cardImage.setAttribute("height", "250");
+        location.innerHTML = `<span>Location:</span> ${temple.location}`;
+        dedicated.innerHTML = `<span>Dedicated:</span> ${temple.dedicated}`;
+        area.innerHTML = `<span>Size:</span> ${temple.area}sq ft`;
+        
+        listContainer.appendChild(location);
+        listContainer.appendChild(dedicated);
+        listContainer.appendChild(area);
+
+        cardContainer.appendChild(cardTitle);
+        cardContainer.appendChild(cardImage);
+        cardContainer.appendChild(listContainer);
+
+        document.querySelector("#gallery-container").appendChild(cardContainer);
+    });
+};
+
+
+createCards(temples)
+
+
+// -------------------  Filters  ----------------------------
+
+const homeLink = document.querySelector("#home");
+const oldLink = document.querySelector("#old");
+const newLink = document.querySelector("#new");
+const largeLink = document.querySelector("#large");
+const smallLink = document.querySelector("#small");
+const filterTitle = document.querySelector("#filter-title");
+const navBar = document.querySelectorAll(".navElement");
+
+homeLink.addEventListener("click", () => {
+    toggleActive(event.target);
+    filterTitle.textContent = "Home";
+    createCards(temples);
+})
+
+oldLink.addEventListener("click", () =>{
+    toggleActive(event.target);
+    let oldTemples = temples.filter(temple => parseInt(temple.dedicated.split(",")[0]) < 1900);
+    filterTitle.textContent = "Old";
+    createCards(oldTemples);
+})
+
+newLink.addEventListener("click", () => {
+    toggleActive(event.target);
+    let newTemples = temples.filter(temple => parseInt(temple.dedicated.split(",")[0]) > 2000);
+    filterTitle.textContent = "New";
+    createCards(newTemples);
+})
+
+largeLink.addEventListener("click", () => {
+    toggleActive(event.target);
+    let largeTemples = temples.filter(temple => temple.area > 90000);
+    filterTitle.textContent = "Large";
+    createCards(largeTemples);
+})
+
+smallLink.addEventListener("click", () => {
+    toggleActive(event.target);
+    let smallLink = temples.filter(temple => temple.area < 10000);
+    filterTitle.textContent = "Small";
+    createCards(smallLink);
+})
+
+function toggleActive(activeElement){
+    navBar.forEach( element => element.classList.contains("active") && element.classList.remove("active"));
+    activeElement.classList.add("active")
+};

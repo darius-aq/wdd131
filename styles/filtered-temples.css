@@ -39,10 +39,19 @@ h1, header p{
     display: none;
 }
 
+.menu-container{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+
+
 #menu{
-    position: absolute;
+    /* position: absolute;
     top: 1.8rem;
     right: 1.5rem;
+     */
+    
     font-size: 1.5rem;
     border: 0;
     background: none;
@@ -51,6 +60,8 @@ h1, header p{
     font-weight: bold;
     padding: 0.92rem;
 }
+
+
 
 #menu::before{
     content: "☰";
@@ -62,6 +73,15 @@ h1, header p{
 
 nav{
     background-color: var(--secondary-color);
+    width: fit-content;
+    justify-self: end;
+}
+
+
+
+nav.open{
+    width: auto;
+    justify-self: stretch;
 }
 
 nav ul{
@@ -77,6 +97,7 @@ nav a {
     color: #fff;
     text-align: center;
     padding: 1rem;
+    height: 100%;
     font-size: larger;
     font-weight: bold;
 }
@@ -92,36 +113,47 @@ nav a:hover{
 }
 
 .active::before{
-    content:"📌";
+    content:"📍";
 }
 
 main{
-    max-width: 937px;
-    margin: 2rem 2%;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 2rem;
-    justify-items: center;
+    /* padding: 2rem; */
+    
 }
 
 main h1{
     grid-column: 1/-1;
 }
 
-main figure{
+/*==================================== Gallery ===================================*/
+
+#gallery-container{
+    max-width: 60rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 2rem;
+    justify-items: center;
+    margin:  0 auto;
+}
+.card-container{
     margin: 0.5rem;
     padding: 0.5rem;
     text-align: center;
 }
 
-figure img{
-    width: 100%;
+.card-container img{
+    max-width: 100%;
     height: auto;
+    min-width: 100px;
 }
 
-figure figcaption{
+.card-container li{
     padding: 0.3rem;
+    list-style-type: none;
+    overflow-wrap: anywhere;
 }
+
+
 
 footer{
     background-color: var(--primary-color);
