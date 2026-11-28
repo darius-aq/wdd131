@@ -1,0 +1,178 @@
+:root{
+    --primary-color: #155263;
+    --secondary-color:#F4F6F8;
+    --accent-color:  #757576;
+    --accent-color2: #ececec;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    
+}
+
+h1{
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    
+}
+.form-cont{
+    max-width: 30rem;
+    margin: 2rem auto;
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 1px solid #D0D7DE;
+}
+
+form{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: var(--secondary-color);
+}
+
+fieldset{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: var(--accent-color2);
+    border-radius: 1rem;
+    border-color:var(--accent-color2);
+}
+
+legend{
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: .5rem;
+    border-radius: .5rem;
+}
+
+
+fieldset:first-of-type > label{
+    margin-top: 3rem;
+}
+
+fieldset:first-of-type > label:first-of-type{
+    margin-top: 0;
+}
+
+.checkbox-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.checkbox-container label{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+input[type="checkbox"]{
+    min-width: 44px;
+    min-height: 44px;
+}
+
+label[for="review"],
+label[for="fname"]{
+    margin-top: 3rem;
+}
+
+fieldset:last-of-type label:first-of-type{
+    margin-top: .5rem;
+}
+
+fieldset:last-of-type label:first-of-type span{
+    font-style: italic;
+}
+
+select[name="pdname"],
+input[name="installation"],
+textarea,
+input[name="fname"]{
+    margin-top: .3rem;
+    min-height: 44px;
+    padding: .5rem;
+    border-radius: 1rem;
+    border: 1px solid #D0D7DE;
+}
+
+label[for="review"] span,
+label[for="fname"] span{
+    color: var(--primary-color);
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* -------------------------------------Star Rating----------------------------- */
+
+.rating-container label::before{
+    content:'\2606';
+    color: var(--accent-color);
+}
+
+.rating-container input:checked ~ label:before{
+    content:'\2605';
+    color: var(--primary-color);
+}
+
+.rating-container input:hover ~ label:before{
+    content:'\2605';
+    color: var(--accent-color);
+}
+
+.rating-container input{
+    display: none;
+}
+
+.rating-container{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 2.2rem;
+    min-width: 44px;
+    background-color: #fff;
+    border-radius: 1rem;
+}
+
+
+/* Button */
+
+input[type="submit"]{
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 1.2rem;
+}
+
+input[type="submit"]:hover{
+    background-color: var(--accent-color);
+
+}
+
+/* ---------------------------------------------FOOTER------------------------------------------- */
+
+footer{
+    background-color: var(--primary-color);
+    color: var(--accent-color2);
+    text-align: center;
+    font-family: var(--font-page);
+    font-size: 1.1rem;
+    font-weight: 550;
+    padding: 1rem;
+}
+
+#lastModified{
+    margin-top: 0.8rem;
+    font-size: 0.8rem;
+}

@@ -1,0 +1,36 @@
+:root{
+    --primary-color : rgb(43, 36, 34);
+    --secondary-color: rgb(126,37,21);
+    --accent-color: rgb(229, 190, 0);
+    --accent-color2: rgb(255, 255, 255);
+    --accent-color3: rgb(220, 220, 220);
+    --title-font: "Cinzel", serif;
+    --text-font: "Open Sans", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: var(--primary-color);
+}
+
+h1.web-title {
+    color: var(--accent-color);
+    font-family: var(--title-font);
+}
+
+p.web-title {
+    color: var(--accent-color2);
+    font-family: var(--title-font);
+}
+
+.logo img {
+    margin-left: 20px;
+}
+
+h2{
+    background-color: var(--accent-color3);
+}
