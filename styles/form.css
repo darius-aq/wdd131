@@ -45,7 +45,6 @@ fieldset{
     padding: 1rem;
     background-color: var(--accent-color2);
     border-radius: 1rem;
-    border-color:var(--accent-color2);
 }
 
 legend{
@@ -77,8 +76,8 @@ fieldset:first-of-type > label:first-of-type{
 }
 
 input[type="checkbox"]{
-    min-width: 44px;
-    min-height: 44px;
+    min-width: 30px;
+    min-height: 30px;
 }
 
 label[for="review"],
@@ -99,7 +98,7 @@ input[name="installation"],
 textarea,
 input[name="fname"]{
     margin-top: .3rem;
-    min-height: 44px;
+    min-height: 30px;
     padding: .5rem;
     border-radius: 1rem;
     border: 1px solid #D0D7DE;
@@ -138,8 +137,7 @@ label[for="fname"] span{
     flex-direction: row-reverse;
     justify-content: center;
     gap: 1rem;
-    font-size: 2.2rem;
-    min-width: 44px;
+    font-size: 1.8rem;
     background-color: #fff;
     border-radius: 1rem;
 }
@@ -175,4 +173,37 @@ footer{
 #lastModified{
     margin-top: 0.8rem;
     font-size: 0.8rem;
+}
+
+@media screen and (max-width: 768px){
+    input[type="checkbox"]{
+        min-width: 44px;
+        min-height: 44px;
+    }
+    select[name="pdname"],
+    input[name="installation"],
+    textarea,
+    input[name="fname"]{
+        min-height: 44px;
+    }
+    .rating-container{
+        font-size: 44px;
+    }
+}
+
+/* ---------------------------- Thank Page------------------------------- */
+
+.thanks-title {
+    color: var(--primary-color);
+    background-color: var(--accent-color2);
+}
+
+.thank-page p{
+    padding: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.thank-page{
+    background-color: var(--secondary-color);
+    height: 24rem;
 }

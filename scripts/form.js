@@ -43,14 +43,16 @@ const products = [
   }
 ];
 
-
 function displayProducts (){
   const selector = document.querySelector("#pdname");
-  let options = `<option value="" disabled selected>Select a Product</option>`;
   products.forEach(product => {
-    options += `<option value="${product.id}">${product.name}</option>`
+    selector.innerHTML += `<option value="${product.id}">${product.name}</option>`
   });
-  selector.innerHTML = options;
 }
-
 displayProducts()
+
+
+
+
+
+

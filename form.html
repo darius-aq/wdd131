@@ -20,8 +20,10 @@
                 <fieldset>
                     <legend>Product and Rating</legend>
 
-                    <label>Product Name</label>
-                    <select name="pdname" id="pdname" required></select>
+                    <label for="pdname">Product Name</label>
+                    <select name="pdname" id="pdname" required>
+                        <option value="" disabled selected>Select a Product</option>
+                    </select>
                     <label>Overall Rating</label>
                     <div class="rating-container">
                         <input id="star-a" type="radio" name="rating" value="five" required>
@@ -36,8 +38,8 @@
                         <label for="star-e"></label>
                     </div>
 
-                    <label>Date of Installation</label>
-                    <input type="date" id="instdate" name="installation" required>
+                    <label for="instdate">Date of Installation</label>
+                    <input type="date"  name="installation" id="instdate" required>
                     
                 </fieldset>
                 <fieldset>
