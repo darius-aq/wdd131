@@ -7,7 +7,7 @@
     <meta name="author" content="Darius Cesar Arocutipa Quispe">
     <meta name="description" content="Check a general view of our full website and explore the different materials we offer to our visitors.">
     <link rel="stylesheet" href="styles/index.css">
-
+    <script defer src="scripts/ham-button.js"></script>
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,34 +15,150 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital@0;1&display=swap" rel="stylesheet">
+    
+    
 </head>
 <body>
     <header>
-        <picture class="logo">
-            <source srcset="images/violin-logo-large.svg" media="(min-width:800px)">
-            <img src="images/violin-logo.svg" alt="Strings of paganini logo" width="110" height="110">
-        </picture>
-        <div class="web-title">
+        <div>
+            <picture class="logo">
+                <source srcset="images/violin-logo-large.svg" media="(min-width:800px)">
+                <img src="images/violin-logo.svg" alt="Strings of paganini logo" width="110" height="110">
+            </picture>
             <h1>The Strings of Paganini Club</h1>
         </div>
-        <nav>
+        <button id="menu" class="ham-button" aria-label="open menu"></button>
+        <nav class="navigation">
             <ul>
-                <li class="ham-button"><button></button></li>
-                <li><a href="index.html">Home</a></li>
+                <li class="active"><a href="index.html">Home</a></li>
                 <li><a href="how-start.html">How to start?</a></li>
-                <li><a href="materials.html">Materials</a></li>
+                <li><a href="materials.html">Resources</a></li>
                 <li><a href="articles.html">Articles</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <picture>
-            <source>
-            <img src="" alt="">
-        </picture>
+        <div class="hero-section">
+            <figure class="hero">
+                <picture>
+                    <source media="(min-width: 1200px)" srcset="images/home-hero-large.webp">
+                    <source media="(min-width: 800px)" srcset="images/home-hero-medium.webp">
+                    <img src="images/home-hero.webp" alt="Violin resting on wooden surface" width="800" width="1200">
+                </picture>
+                <figcaption>
+                    <span class="credits mobile">Photo by luian C on <a target="_blank" href="https://www.pexels.com/photo/beautiful-violin-resting-on-wooden-surface-40708358/">Pexels</a>.</span>
+                    <span class="credits desktop">Photo by MART PRODUCTION on <a target="_blank" href="https://www.pexels.com/photo/a-girl-playing-the-violin-8471819/">Pexels</a>.</span>
+                </figcaption>
+            </figure>
+            <div class="hero-text-container">
+                <h1>Learn Togheter</h1>
+                <p>Learning an instruments is a long Journey. What best way to do it by joining a group of learners like you. <span>Joins us a meeting</span></p>
+                <button>Check Schedules</button>
+            </div>
+        </div>
+        <!-- Contact us fast sticky button -->
+        <a class="floating-contact" href="#contact-section"><img src="images/email-icon.svg" alt="email icon"></a>
+
+        <!-- Main body -->
+        <div class="body-content">
+            <div class="main-section">
+                <section>
+                    <figure>
+                        <img src="images/how-start.webp" alt="Person holding a violin and bow" loading="lazy" width="400" height="400"> 
+                        <figcaption class="credits">Photo by zeynep aldan on <a href="https://www.pexels.com/photo/holding-the-violin-and-bow-19383498/">Pexels</a></figcaption>
+                    </figure>
+                    <div>
+                        <h3>Learn Where to Start</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum asperiores odio commodi vel placeat illum suscipit ab, libero beatae deleniti.</p>
+                        <button>Start Here</button>
+                    </div>
+                </section>
+                <section>
+                    <figure>
+                        <img src="images/join-group.webp" alt="Close up of people playing the violins" loading="lazy" width="400" height="400"> 
+                        <figcaption class="credits">Photo by Alexander Zvir on <a href="https://www.pexels.com/photo/close-up-of-people-playing-on-violins-11515563/">Pexels</a></figcaption>
+                    </figure>
+                    <div>
+                        <h3>Join a Group</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore exercitationem magni id quas officia deserunt.</p>
+                        <button>Contact Us</button>
+                    </div>
+                </section>
+            </div>
+
+            <section class="product-recommend-section">
+                <section>
+                    <figure>
+                        <picture>
+                            <source media="(min-width: 1200px)" srcset="images/online-resources-large.webp">
+                            <img src="images/online-resources.webp" alt="Girl holding a violin in front of a violin" width="360" height="423" loading="lazy">
+                        </picture>
+                        <figcaption>
+                            <span class="credits">Photo by Tima Miroshnichenko on <a target="_blank" href="https://www.pexels.com/photo/teenage-girl-sitting-on-a-couch-holding-a-violin-in-front-of-a-tablet-6671719/">Pexels</a>.</span>
+                        </figcaption>
+                    </figure>
+                    <div>
+                        <h3>Online Resources</h3>
+                        <button>Start Using</button>
+                    </div>
+                </section>
+                <section>
+                    <figure>
+                        <picture>
+                            <source media="(min-width: 1200px)" srcset="images/product-resources-large.webp">
+                            <img src="images/product-resources.webp" alt="Close up of violins hanging" width="360" height="423" loading="lazy">
+                        </picture>
+                        <figcaption>
+                            <span class="credits desktop">Photo by ROMAN ODINTSOV on <a target="_blank" href="https://www.pexels.com/photo/an-array-of-fiddles-handing-on-a-wall-5855909/">Pexels</a>.</span>
+                            <span class="credits mobile">Photo by Berke Can on <a target="_blank" href="https://www.pexels.com/photo/close-up-shot-of-violins-9158317/">Pexels</a>.</span>
+                        </figcaption>
+                    </figure>
+                    <div>
+                        <h3>What to buy?</h3>
+                        <button>More</button>
+                    </div>
+                </section>
+            </section>
+            <section class="articles">
+                <!-- Phones will just have a presentation for the article -->
+                <h2>Recommended Reading</h2>
+                <div class="article-phone-layout">
+                    <figure>
+                        <img src="images/article-recom.webp" alt="Violin over a notebook with tones next to a window" width="500" height="333" loading="lazy">
+                        <figcaption class="credits">Photo by Daria Nekipelova on <a target="_blank" href="Photo by Daria Nekipelova: https://www.pexels.com/photo/close-up-on-notebook-with-tones-on-windowsill-9731983/">Pexels</a>.</figcaption>
+                    </figure>
+                    <div>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum quasi nulla minus quaerat doloribus dolore, accusantium iste molestiae obcaecati cupiditate dolorem, eius non minima nam. Necessitatibus suscipit hic blanditiis ad?</p>
+                        <button>Browse Articles</button>
+                    </div>
+                </div>
+                <!-- This will be Java Script card generated for desktop -->
+                <div class="article-desktop-layout">
+                    <section>
+                        <img src="" alt="">
+                        <h3>The Violin</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus dolore expedita repellat corrupti tempora? Libero officiis neque, provident dolorum amet beatae qui necessitatibus itaque hic!</p>
+                    </section>
+                </div>
+            </section>
+        </div>
     </main>
     <footer>
-
+        <form action="" id="contact-section">
+            <h2>Request Joining</h2>
+            <label for="fname">Name</label>
+            <input type="text" name="fname" id="fname">
+            <label for="email">E-mail</label>
+            <input type="email" name="email" id="email">
+            <input type="submit" value="Send Request">
+        </form>
+        <button>Check Schedules</button>
+        <p>+51902785769</p>
+        <p>pgstrings@gmail.com</p>
+        <p class="address">Juana Espinoza, Magisterial, Arequipa, 54174, Perú</p>
+        <img src="images/osm-clubmap.webp" alt="map"> 
+        <span>Map data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></span>
+        <p>&copy; 2026 Darius Arocutipa Peru</p>
     </footer>
 </body>
 </html>

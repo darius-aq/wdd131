@@ -1,3 +1,4 @@
+const reviewDisplay = document.querySelector("#review-count");
 
 function getCount(){
     return JSON.parse(localStorage.getItem("reviewCount"));
@@ -11,3 +12,5 @@ function incrementReviews() {
 }
 
 incrementReviews();
+
+reviewDisplay.textContent = reviews;
