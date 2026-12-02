@@ -26,6 +26,8 @@ header{
 
 header h1{
     display: none;
+    color: var(--accent-color);
+    font-family: var(--title-font);
 }
 
 header.open{
@@ -120,10 +122,6 @@ nav li:hover{
 }
 
 /* ===================================HERO  Image============================================= */
-/* img{
-    width: 100%;
-    height: auto;
-} */
 
 .hero-section{
     position: relative;
@@ -139,6 +137,7 @@ nav li:hover{
     height: auto;
 }
 
+/* ---------------------------- Credits - for all picture ------------------------------------- */
 .credits{
     position: absolute;
     bottom: .2rem;
@@ -149,30 +148,35 @@ nav li:hover{
     background-color: rgb(from var(--text-color) r g b / 0.7);
     color: var(--bg-main-color);
     font-family: var(--text-font);
-    font-size: .5rem;
+    font-size: clamp(.5rem, 1vw, 1rem);
     z-index: 1;
+}
+
+.credits a{
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--bg-main-color);
 }
 
 .desktop {
     display: none;
 }
+/* -+---------------------------------------------------------------------------------------------+- */
 
 .hero-text-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
     position: absolute;
     bottom: 0 ;
     margin-block: clamp(2rem, 30vw, 20rem);
     background-color: rgb(from var(--text-color) r g b / 0.4);
     color: var(--bg-main-color);
     text-align: center;
-    padding: clamp(1.5rem, 10vw, 3rem);
+    padding: clamp(.1rem, 7vw, 3rem);
     width: 100%;    
 }
 
-.hero-text-container{
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-}
 
 .hero-text-container p, .hero-text-container button{
     font-size: clamp(.8rem, 2vw, 1.1rem);
@@ -333,13 +337,36 @@ nav li:hover{
     display: flex;
     gap: 1rem;
     flex-direction: column;
-    padding: 1rem;
+    padding: .5rem;
     border: 1px solid black;
     width: fit-content;
     max-width: 440px;
 }
 
+.article-phone-layout div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: .8rem;
+    gap: 1.5rem;
+    padding: .6rem;
+}
+
+.article-phone-layout button{
+    border: none;
+    background-color: var(--accent-color);
+    font-family: var(--text-font);
+    padding: .5rem .8rem;
+}
+
+.article-phone-layout button:hover{
+     box-shadow: 0 0 4px 2px rgb(from var(--text-color) r g b / 0.7);
+}
+
 .articles{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: clamp(1rem, 2vw, 2rem);
     color: var(--text-color);
     font-family: var(--text-font);
@@ -351,6 +378,9 @@ nav li:hover{
     border-bottom: 1px solid var(--title-color);
     margin-bottom: 1rem;
 }
+.article-desktop-layout{
+    display: none;
+}
 
 img{
     width: 100%;
@@ -360,8 +390,155 @@ img{
 /*================== FOOTER ========= */
 
 footer{
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
     background-color: var(--header-color);
+    padding: 1rem 1.5rem;
 }
+
+footer h2{
+    font-family: var(--title-font);
+    color: var(--accent-color);
+    border-bottom: 1px solid var(--accent-color);
+    padding-bottom: .3rem;
+    margin-bottom: 1rem;
+}
+
+.footer-logo{
+    width: clamp(8rem, 10vw, 16rem);
+    height: auto;
+}
+
+/* Form Section */
+.form-section{
+    display: flex;
+    flex-direction: column;
+    color: var(--bg-main-color);
+    font-family: var(--text-font);
+    width: 100%;
+}
+
+
+.form-section label{
+    margin-block: 1rem .5rem;
+}
+
+#contact-section input{
+    width: 100%;
+    display: block;
+    min-height: 44px;
+    border: none;
+    border-radius: .5rem;
+    padding: .5rem;
+}
+
+#contact-section input[type="email"]{
+    border-radius: 0 .5rem .5rem 0;
+}
+
+#contact-section span{
+    background-color: var(--title-color);
+    width: fit-content;
+    height: 100%;
+    padding: .4rem .2rem;
+    border-radius: .5rem 0 0 .5rem;
+}
+
+.form-section div{
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.form-section input[type="submit"]{
+    background-color: var(--accent-color);
+    font-family: var(--text-font);
+    border-radius: 1rem;
+}
+
+.form-section input[type="submit"]:hover{
+    box-shadow: 0 0 5px 1px rgb(from var(--accent-color) r g b / 0.6);
+}
+/* Thanks message section */
+
+.form-section{
+    display: flex;
+}
+.thanks-message{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+    border: 1px solid var(--bg-main-color);
+    padding: 1.3rem .6rem;
+}
+.thanks-message h2{
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    text-align: center;
+}
+.thanks-message p{
+    font-size: .75rem;
+    padding-inline: .5rem;
+    font-family: var(--text-font);
+    color: var(--bg-main-color);
+}
+
+.thanks-message button{
+    margin-top: 1.5rem;
+    min-height: 44px;
+    padding-inline: .8rem;
+    border-radius: 1rem;
+    border: none;
+    background-color: var(--accent-color);
+}
+
+.thanks-message button:hover{
+    box-shadow: 0 0 5px 1px rgb(from var(--accent-color) r g b / 0.6);
+}
+
+/* Footer end */
+
+.footer-end{
+    padding-top: 1rem;
+    margin-top: 1.3rem;
+    border-top: 1px solid var(--bg-main-color);
+    text-align: center;
+    width: 100%;
+    color: var(--bg-main-color);
+}
+
+.footer-end img{
+    width: 1.5rem;
+    height: auto;
+}
+
+.footer-end div{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    gap: .4rem;
+    padding-block: .1rem;
+}
+
+.footer-end div p{
+    padding-top: .2rem;
+    font-family: var(--text-font);
+    font-size: clamp(.8rem, 1.5vw, 1.6rem);;
+}
+
+.footer-end > p{
+    font-family: var(--title-font);
+    font-size: clamp(1rem, 1.5vw, 1.6rem);
+    margin-top: 2rem;
+    background-color: var(--title-color);
+}
+
+
+footer figure{
+    position: relative;
+}
+
 /* =========================================== MEDIA SCREEN ===================================================== */
 
 @media screen and (min-width: 1110px){
@@ -388,8 +565,6 @@ footer{
     }
     header h1{
         display: inline;
-        color: var(--accent-color);
-        font-family: var(--title-font);
         font-size: clamp(1rem, 2.25vw, 2rem);
     }
 
