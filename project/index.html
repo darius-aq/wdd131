@@ -8,6 +8,7 @@
     <meta name="description" content="Check a general view of our full website and explore the different materials we offer to our visitors.">
     <link rel="stylesheet" href="styles/index.css">
     <script defer src="scripts/ham-button.js"></script>
+    <script defer src="scripts/gallery-slide.js"></script>
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +23,7 @@
     <header>
         <div>
             <picture class="logo">
-                <source srcset="images/violin-logo-large.svg" media="(min-width:800px)">
+                <source srcset="images/violin-logo-large.svg" media="(min-width:700px)">
                 <img src="images/violin-logo.svg" alt="Strings of paganini logo" width="110" height="110">
             </picture>
             <h1>The Strings of Paganini Club</h1>
@@ -42,7 +43,7 @@
             <figure class="hero">
                 <picture>
                     <source media="(min-width: 1200px)" srcset="images/home-hero-large.webp">
-                    <source media="(min-width: 800px)" srcset="images/home-hero-medium.webp">
+                    <source media="(min-width: 700px)" srcset="images/home-hero-medium.webp">
                     <img src="images/home-hero.webp" alt="Violin resting on wooden surface" width="800" width="1200">
                 </picture>
                 <figcaption>
@@ -87,7 +88,7 @@
             </div>
 
             <section class="product-recommend-section">
-                <section>
+                <section id="online-resources" class="displayed-gallery">
                     <figure>
                         <picture>
                             <source media="(min-width: 1200px)" srcset="images/online-resources-large.webp">
@@ -102,7 +103,7 @@
                         <button>Start Using</button>
                     </div>
                 </section>
-                <section>
+                <section id="product-resources" class="hidden-gallery">
                     <figure>
                         <picture>
                             <source media="(min-width: 1200px)" srcset="images/product-resources-large.webp">
@@ -115,10 +116,15 @@
                     </figure>
                     <div>
                         <h3>What to buy?</h3>
-                        <button>More</button>
+                        <button>Check Options</button>
                     </div>
                 </section>
+                <div class="buttons-gallery">
+                    <button class="next">❮</button>
+                    <button class="next">❯</button>
+                </div>
             </section>
+
             <section class="articles">
                 <!-- Phones will just have a presentation for the article -->
                 <h2>Recommended Reading</h2>
@@ -144,32 +150,37 @@
         </div>
     </main>
     <footer>
-        <h2>Request Joining</h2>
-        <img class="footer-logo" src="images/violin-logo.svg" alt="Strings of paganini logo" width="110" height="110" loading="lazy">
-        <form method="get" id="contact-section">
-            <div class="form-section">
-                <label for="fname">Name (*)</label>
-                <input type="text" name="fname" id="fname" placeholder="Jane Doe" required>
-                <label for="email">E-mail (*)</label>
-                <div><span class="email-symbol">@</span><input type="email" name="email" id="email" placeholder="example@gmail.com" required></div>
-                <input type="submit" value="Send Request">
+        <section>
+            <h2>Request Joining</h2>
+            <img class="footer-logo" src="images/violin-logo.svg" alt="Strings of paganini logo" width="110" height="110" loading="lazy">
+            <form method="get" id="contact-section">
+                <div class="form-section">
+                    <label for="fname">Name (*)</label>
+                    <input type="text" name="fname" id="fname" placeholder="Jane Doe" required>
+                    <label for="email">E-mail (*)</label>
+                    <div><span class="email-symbol">@</span><input type="email" name="email" id="email" placeholder="example@gmail.com" autocomplete="email" required></div>
+                    <input type="submit" value="Send Request">
+                </div>
+                <div class="thanks-message">
+                    <h2>Thanks for your Request</h2>
+                    <p>You will receive an email in answer soon. In the meanwhile consider joining one meeting.</p>
+                    <button>Check Schedules</button>
+                </div>
+            </form>
+            <h2 class="title-location">Find Us</h2>
+            <div class="location">
+                <div><img src="images/location-icon.svg" alt="location pointer icon"><p class="address">Juana Espinoza, Magisterial, Arequipa, 54174, Perú</p></div>
+                <figure>
+                    <a href="https://maps.app.goo.gl/VY5wEGUyotptfkL66" target="_blank"><img src="images/osm-clubmap.webp" alt="map showing location of the club" width="421" height="421" loading="lazy"></a>
+                    <figcaption class="credits">Map data from <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a>.</figcaption>
+                </figure>
             </div>
-            <div class="thanks-message">
-                <h2>Thanks for your Request</h2>
-                <p>You will receive an email in answer soon. In the meanwhile consider joining one meeting.</p>
-                <button>Check Schedules</button>
-            </div>
-        </form>
-        <div>
-            <p class="address">Juana Espinoza, Magisterial, Arequipa, 54174, Perú</p>
-            <figure>
-                <img src="images/osm-clubmap.webp" alt="map" width="421" height="421" loading="lazy"> 
-                <figcaption class="credits">Map data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</figcaption>
-            </figure>
-        </div>
+        </section>
         <div class="footer-end">
-            <div><img src="images/phone-icon.svg" alt="" width="40px" height="40px" loading="lazy"><p>+51902785769</p></div>
-            <div><img src="images/email-icon-footer.svg" alt="" width="40px" height="40px" loading="lazy"><p>pgstrings@gmail.com</p></div>
+            <div><img src="images/phone-icon.svg" alt="phone icon"><p>+51902785769</p></div>
+            <div><img src="images/email-icon-footer.svg" alt="email icon in the footer"><p>pgstrings@gmail.com</p></div>
+            <div><img src="images/reference-icon.svg" alt="book reference icon"><a href="references.html">References list</a></div>
+            <!-- <span>credits from icon iconbuddy https://iconbuddy.com/ooui</span> -->
             <p>&copy; 2026 Darius Arocutipa Peru</p>
         </div>
     </footer>
