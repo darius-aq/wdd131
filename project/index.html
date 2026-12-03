@@ -7,8 +7,11 @@
     <meta name="author" content="Darius Cesar Arocutipa Quispe">
     <meta name="description" content="Check a general view of our full website and explore the different materials we offer to our visitors.">
     <link rel="stylesheet" href="styles/index.css">
+    <link rel="icon" type="image/svg+xml" href="images/violin-logo-large.svg">
     <script defer src="scripts/ham-button.js"></script>
     <script defer src="scripts/gallery-slide.js"></script>
+    <script defer src="scripts/article-generator.js"></script>
+    <script defer src="scripts/footer-form.js"></script>
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +47,7 @@
                 <picture>
                     <source media="(min-width: 1200px)" srcset="images/home-hero-large.webp">
                     <source media="(min-width: 700px)" srcset="images/home-hero-medium.webp">
-                    <img src="images/home-hero.webp" alt="Violin resting on wooden surface" width="800" width="1200">
+                    <img src="images/home-hero.webp" alt="Violin resting on wooden surface" width="800" height="1200" fetchpriority="high">
                 </picture>
                 <figcaption>
                     <span class="credits mobile">Photo by luian C on <a target="_blank" href="https://www.pexels.com/photo/beautiful-violin-resting-on-wooden-surface-40708358/">Pexels</a>.</span>
@@ -54,7 +57,7 @@
             <div class="hero-text-container">
                 <h1>Learn Togheter</h1>
                 <p>Learning an instruments is a long Journey. What best way to do it by joining a group of learners like you. <span>Joins us a meeting</span></p>
-                <button>Check Schedules</button>
+                <a href="how-start.html">Check Schedules</a>
             </div>
         </div>
         <!-- Contact us fast sticky button -->
@@ -71,7 +74,7 @@
                     <div>
                         <h3>Learn Where to Start</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum asperiores odio commodi vel placeat illum suscipit ab, libero beatae deleniti.</p>
-                        <button>Start Here</button>
+                        <a href="how-start.html">Start Here</a>
                     </div>
                 </section>
                 <section>
@@ -82,7 +85,7 @@
                     <div>
                         <h3>Join a Group</h3>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore exercitationem magni id quas officia deserunt.</p>
-                        <button>Contact Us</button>
+                        <a href="#contact-section">Contact Us</a>
                     </div>
                 </section>
             </div>
@@ -100,7 +103,7 @@
                     </figure>
                     <div>
                         <h3>Online Resources</h3>
-                        <button>Start Using</button>
+                        <a href="materials.html">Start Using</a>
                     </div>
                 </section>
                 <section id="product-resources" class="hidden-gallery">
@@ -116,7 +119,7 @@
                     </figure>
                     <div>
                         <h3>What to buy?</h3>
-                        <button>Check Options</button>
+                        <a href="materials.html">Check Options</a>
                     </div>
                 </section>
                 <div class="buttons-gallery">
@@ -135,17 +138,13 @@
                     </figure>
                     <div>
                         <p>Looking for great reads? Explore our collection of handpicked external articles, guides, and deep dives from across the industry.</p>
-                        <button>Browse Articles</button>
+                        <a href="articles.html">Browse Articles</a>
                     </div>
                 </div>
                 <!-- This will be Java Script card generated for desktop -->
                 <div class="article-desktop-layout">
-                    <section>
-                        <img src="" alt="">
-                        <h3>The Violin</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus dolore expedita repellat corrupti tempora? Libero officiis neque, provident dolorum amet beatae qui necessitatibus itaque hic!</p>
-                    </section>
                 </div>
+
             </section>
         </div>
     </main>
@@ -164,7 +163,7 @@
                 <div class="thanks-message">
                     <h2>Thanks for your Request</h2>
                     <p>You will receive an email in answer soon. In the meanwhile consider joining one meeting.</p>
-                    <button>Check Schedules</button>
+                    <a href="how-start.html">Check Schedules</a>
                 </div>
             </form>
             <h2 class="title-location">Find Us</h2>
