@@ -7,11 +7,11 @@
     <meta name="author" content="Darius Cesar Arocutipa Quispe">
     <meta name="description" content="Read about advices and follow steps to be ready to start practicing. Learn where to found resources and check available meeting in our Club.">
     <link rel="stylesheet" href="styles/base.css">
-    <link rel="stylesheet" href="styles/how-start.css">
     <link rel="stylesheet" href="styles/materials.css">
 
     <script defer src="scripts/ham-button.js"></script>
     <script defer src="scripts/footer-form.js"></script>
+    <script defer src="scripts/products-card-generator.js"></script>
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,37 +45,47 @@
         <h1>Resources for Learning</h1>
         <p>What do you need to buy to start? Check some of the products here with their respective store</p>
         <!-- Main toogle -->
-        <button>Online</button>
-        <button>Products</button>
+        <button id="online">Online</button>
+        <button id="product">Products</button>
         <!-- ----------- -->
-        <section class="online displaying">
-            <div class="hero-online">
-                <figure>
-                    <picture>
-                        <source srcset="">
-                        <img src="" alt="">
-                    </picture>
-                    <figcaption>
-                        <a href=""></a>
-                    </figcaption>
-                </figure>
-            </div>
+        
+        <div class="hero-online displaying">
+            <figure>
+                <picture>
+                    <source media="(min-width: 735px)" srcset="images/hero-online-large.webp">
+                    <img src="images/hero-online.jpg" alt="Girl holding a violin in front of a violin" width="360" height="423" loading="lazy">
+                </picture>
+                <figcaption>
+                    <span class="credits">Photo by Tima Miroshnichenko on <a target="_blank" href="https://www.pexels.com/photo/teenage-girl-sitting-on-a-couch-holding-a-violin-in-front-of-a-tablet-6671719/">Pexels</a>.</span>                        
+                </figcaption>
+            </figure>
+            <section class="hero-content">
+                <h2>Online Resources</h2>
+                <p>List of useful Online Resources</p>
+            </section>
+        </div>
+        
+        <div class="hero-products">
+            <figure>
+                <picture>
+                    <source media="(min-width: 735px)" srcset="images/hero-products-large.webp">
+                    <img src="images/hero-products.webp" alt="Close up of violins hanging" width="360" height="423" loading="lazy">
+                </picture>
+                <figcaption>
+                    <span class="credits desktop">Photo by ROMAN ODINTSOV on <a target="_blank" href="https://www.pexels.com/photo/an-array-of-fiddles-handing-on-a-wall-5855909/">Pexels</a>.</span>
+                    <span class="credits mobile">Photo by Berke Can on <a target="_blank" href="https://www.pexels.com/photo/close-up-shot-of-violins-9158317/">Pexels</a>.</span>
+                </figcaption>
+            </figure>
+            <section class="hero-content">
+                <h2>Product Resources</h2>
+                <p>Recommended products</p>
+            </section>
+        </div>
+    
+        <div id="displayed-resources">
             <!-- Java Generated List -->
-        </section>
-        <section class="products">
-            <div class="hero-products">
-                <figure>
-                    <picture>
-                        <source srcset="">
-                        <img src="" alt="">
-                    </picture>
-                    <figcaption>
-                        <a href=""></a>
-                    </figcaption>
-                </figure>
-            </div>
-            <!-- Java Generated List -->
-        </section>
+        </div>
+
     </main>
     <footer>
         <section>
