@@ -187,7 +187,7 @@ main{
 }
 
 .tuning-content p:first-of-type{
-    font-size: clamp(.9rem, 2vw, 1rem);
+    font-size: clamp(.7rem, 1.4vw, 1.4rem);
 }
 
 .tuning-content p{
@@ -246,9 +246,17 @@ main{
 .learning-content h3 span{
     font-size: clamp(.8rem, 1vw, 1rem);
 }
-.learning-content h3 a{
+.learning-content a{
     text-decoration: none;
-    color: var(--title-color);
+    display: contents;
+}
+
+.learning-content section:hover{
+    box-shadow: 0 0 5px 2px rgb(from var(--text-color) r g b/0.5);
+}
+
+.learning-content .pages:hover{
+    box-shadow: none;
 }
 
 .learning-content section{
@@ -264,6 +272,7 @@ main{
 
 .learning-content section p, .learning-content ul a{
     text-decoration: none;
+    font-family: clamp(.7rem, 1.4vw, 1.4rem);
     font-family: var(--text-font);
     color: var(--text-color);
 }
@@ -302,9 +311,17 @@ main{
     border-bottom: 1px solid var(--title-color);
 }
 
+.schedules p{
+    font-family: var(--text-font);
+    color: var(--text-color);
+    font-size: clamp(.7rem, 1.4vw, 1.4rem);
+    padding-inline: clamp(1rem, 2vw, 3rem);
+}
+
 table{
     border-collapse: collapse;
     text-align: center;
+    caption-side: bottom;
 }
 
 thead{
@@ -312,7 +329,51 @@ thead{
     background-color: var(--title-color);
     color: var(--accent-color2);
 }
+
+thead th{
+    padding-block: .6rem;
+    font-size: clamp(.8rem, 1.7vw, 1.6rem);
+}
+
+
 td{
+    padding-block: .5rem;
     font-family: var(--text-font);
     color: var(--text-color);
+    font-size: clamp(.7rem, 1.4vw, 1.4rem);
 }
+
+tbody tr:nth-child(even){
+    background-color: rgb( from var(--accent-color) r g b /0.3);
+}
+
+tbody tr:nth-child(even) td{
+    color: var(--title-color);
+}
+
+td a{
+    text-decoration: none;
+    color: var(--header-color);
+    border-bottom: 1px solid var(--title-color);
+}
+
+td span{
+    color: var(--title-color);
+    font-weight: 600;
+}
+
+td:nth-child(even){
+    border-inline: 1px dashed var(--text-color);
+}
+td:last-child{
+    border-right: none;
+}
+
+caption{
+    font-size: smaller;
+    padding: 1rem;
+    font-family: var(--text-font);
+    font-style: italic;
+}
+
+/* For phones because ig ot confused */
