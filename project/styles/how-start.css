@@ -1,0 +1,226 @@
+/* ELIMINATE LATER   ><<>>>><>>>< */
+:root{
+    --header-color : rgb(43, 36, 34);
+    --bg-main-color: rgb(250, 247, 240);
+    --accent-color: rgb(229, 190, 0);
+    --accent-color2: rgb(252, 252, 252);
+    --text-color: rgb(54, 69, 79);
+    --title-color: rgb(126,37,21);
+    --title-font: "Cinzel", serif;
+    --text-font: "Open Sans", sans-serif;
+}
+/* ------------------------------------------------- */
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+main{
+    background-color: var(--bg-main-color);
+}
+
+.gear-up{
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+/* Hero and Title */
+.hero-gearup{
+    position: relative;
+}
+
+.hero-gearup div{
+    position: absolute;
+    display: block;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(from var(--text-color) r g b/ 0.5);
+    text-align: center;
+    color: var(--accent-color2);
+    padding: clamp(2rem, 3vw, 4rem);
+}
+
+.hero-gearup div h1{
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-family: var(--title-font);
+
+}
+
+.hero-gearup div p{
+    font-family: var(--text-font);
+    font-size: clamp(1.2rem, 1vw, 2rem) ;
+}
+
+/* ===================Gear Up========================== */
+.cards-gearup{
+    display: flex;
+    flex-direction: column;
+    padding-inline: clamp(1rem, 2vw, 3rem);
+    gap: clamp(.5rem, 2vw, 3rem);
+}
+
+.cards-gearup div:first-of-type h2{
+    font-family: var(--title-font);
+    color: var(--title-color);
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    grid-column: 1/-1;
+    border-bottom: 1px solid var(--title-color);
+} 
+
+.cards-gearup div:first-of-type p{
+    margin-top: 2rem;
+    font-family: var(--text-font);
+    color: var(--text-color);
+    font-size: clamp(1.2rem, 1vw, 2rem) ;
+    grid-column: 1/-1;
+    padding-bottom: 2rem;
+}
+
+.cards-gearup div:last-of-type{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: clamp(2rem, 3vw, 4rem);
+    flex: 1 1 280px;
+    align-items: stretch;
+}
+
+/* cards design */
+
+.cards-gearup section{
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 260px;
+    padding: clamp(1rem, 1vw, 2rem);
+    border: 1px solid var(--text-color);
+    gap: clamp(.8rem, 1vw, 1rem);
+    max-width: 400px;
+    min-width: 280px;
+    gap: 2rem;
+}
+
+.cards-gearup section figure{
+    position: relative;
+}
+
+.cards-gearup section h2{
+    font-family: var(--title-font);
+    color: var(--title-color);
+    display: block;
+    width: 100%;
+    font-size: clamp(1.4rem, 2vw, 3rem);
+    border-bottom: 1px solid var(--title-color);
+}
+
+.cards-gearup section p{
+    font-family: var(--text-font);
+    color: var(--text-color);
+    font-size: clamp(1rem, 1.2vw, 1.5rem);
+}
+
+.cards-gearup section > a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color: var(--accent-color);
+    font-family: var(--text-font);
+    padding: 0.8rem;
+    text-align: center;
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+}
+
+.cards-gearup section > a:hover{
+    box-shadow: 0 0 5px 1px rgb(from var(--text-color) r g b / 0.5);
+}
+
+.cards-gearup section h2,
+.cards-gearup section p,
+.cards-gearup section a{
+    padding: clamp(0.2rem, 1vw, 1.1rem);
+}
+
+/* =========================Tunning============================ */
+
+.hero-divide{
+    position: relative;
+}
+.hero-divide div{
+    display: flex;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--accent-color2);
+    background-color: rgb(from var(--text-color) r g b / 0.6);
+    width: 100%;
+    height: 100%;
+}
+
+
+.hero-divide div h2{
+    font-size: clamp(1.2rem, 4vw, 4rem);
+    font-family: var(--title-font);
+}
+
+.hero-divide div p{
+    font-size: clamp(0.6rem, 1.5vw, 3rem);
+    font-family: var(--text-font);
+}
+
+
+
+
+/* tuning content */
+.tuning-content{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-inline: clamp(1rem, 3vw, 4rem);
+}
+
+.tuning-content p:first-of-type{
+    font-size: clamp(.9rem, 2vw, 1rem);
+}
+
+.tuning-content p{
+    font-family: var(--text-font);
+    color: var(--text-color);
+}
+
+.tuning-content h2{
+    font-size: clamp(1.2rem, 2.5vw, 2.4rem);
+    font-family: var(--title-font);
+    color: var(--title-color);
+    border-bottom: 1px solid var(--title-color);
+}
+
+.tuning-content figure{
+    position: relative;
+}
+
+.video-date, .tuning-note{
+    font-style: italic;
+    font-size: clamp(.7rem, 1vw, 1rem);
+}
+.tuning-content figure{
+    max-width: 450px;
+    align-self: center;
+    border: .5rem solid var(--accent-color2);
+    box-shadow: 0 0 5px 2px rgb(from var(--text-color) r g b/0.5);
+    margin-bottom: 3rem;
+}
+
+/* =============================================Learning Materials=================================================== */
+
+.learning h2{
+    font-family: var(--title-font);
+    color: var(--title-color);
+}
