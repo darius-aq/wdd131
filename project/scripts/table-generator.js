@@ -63,7 +63,7 @@ function displayRow(data){
         <td>${data.day}</td>
         <td>${data.month}</td>
         <td>${data.host}</td>
-        <td>${data.location||"Not available"}</td>
+        <td>${data.location||"&#128187;"}</td>
         <td>${data.url ? `<a href="${data.url}" target="_blank">Join</a>`:"Not available"}</td>
     </tr>`
     tableSchedule.innerHTML += dataHtml;
