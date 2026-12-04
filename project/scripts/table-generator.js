@@ -59,12 +59,12 @@ schedulesAvailable.forEach(data =>{
 function displayRow(data){
     let dataHtml = `
     <tr>
-        <td>${data.time}</td>
-        <td>${data.day}</td>
-        <td>${data.month}</td>
-        <td>${data.host}</td>
-        <td>${data.location||"&#128187;"}</td>
-        <td>${data.url ? `<a href="${data.url}" target="_blank">Join</a>`:"<span>Not available</span>"}</td>
+        <td><span class="legend">Time: </span>${data.time}</td>
+        <td><span class="legend">Day: </span>${data.day}</td>
+        <td><span class="legend">Month: </span>${data.month}</td>
+        <td><span class="legend">Host: </span>${data.host}</td>
+        <td><span class="legend">Location: </span>${data.location||"&#128187;"}</td>
+        <td><span class="legend">Url(virtual): </span>${data.url ? `<a href="${data.url}" target="_blank">Join</a>`:"<span>Not available</span>"}</td>
     </tr>`
     tableSchedule.innerHTML += dataHtml;
 }

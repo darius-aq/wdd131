@@ -38,21 +38,21 @@ main{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background-color: rgb(from var(--text-color) r g b/ 0.5);
+    background-color: rgb(from var(--text-color) r g b/ 0.6);
     text-align: center;
     color: var(--accent-color2);
     padding: clamp(2rem, 3vw, 4rem);
 }
 
 .hero-gearup div h1{
-    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-size: clamp(1.3rem, 4vw, 2.5rem);
     font-family: var(--title-font);
 
 }
 
 .hero-gearup div p{
     font-family: var(--text-font);
-    font-size: clamp(1.2rem, 1vw, 2rem) ;
+    font-size: clamp(.8rem, 1.5vw, 2rem) ;
 }
 
 /* ===================Gear Up========================== */
@@ -66,7 +66,7 @@ main{
 .cards-gearup div:first-of-type h2{
     font-family: var(--title-font);
     color: var(--title-color);
-    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-size: clamp(1.3rem, 2.8vw, 2rem);
     grid-column: 1/-1;
     border-bottom: 1px solid var(--title-color);
 } 
@@ -75,7 +75,7 @@ main{
     margin-top: 2rem;
     font-family: var(--text-font);
     color: var(--text-color);
-    font-size: clamp(1.2rem, 1vw, 2rem) ;
+    font-size: clamp(.85rem, 1.5vw, 1.7rem) ;
     grid-column: 1/-1;
     padding-bottom: 2rem;
 }
@@ -119,7 +119,7 @@ main{
 .cards-gearup section p{
     font-family: var(--text-font);
     color: var(--text-color);
-    font-size: clamp(1rem, 1.2vw, 1.5rem);
+    font-size: clamp(.85rem, 1.5vw, 1.7rem);
 }
 
 .button{
@@ -175,9 +175,6 @@ main{
     font-family: var(--text-font);
 }
 
-
-
-
 /* tuning content */
 .tuning-content{
     display: flex;
@@ -187,7 +184,7 @@ main{
 }
 
 .tuning-content p:first-of-type{
-    font-size: clamp(.7rem, 1.4vw, 1.4rem);
+    font-size: clamp(.85rem, 1.5vw, 1.7rem);
 }
 
 .tuning-content p{
@@ -229,7 +226,7 @@ main{
     display: flex;
     flex-direction: column;
     gap: 2rem;
-    padding-inline: clamp(.1rem, 2vw, 4rem);
+    padding-inline: clamp(1rem, 3vw, 4rem);
 }
 
 
@@ -242,11 +239,12 @@ main{
 .learning-content h3{
     font-family: var(--title-font);
     color: var(--title-color);
+    font-size: clamp(.9rem, 1.7vw, 1.6rem);
 }
 .learning-content h3 span{
     font-size: clamp(.8rem, 1vw, 1rem);
 }
-.learning-content a{
+.learning-content > a{
     text-decoration: none;
     display: contents;
 }
@@ -272,7 +270,7 @@ main{
 
 .learning-content section p, .learning-content ul a{
     text-decoration: none;
-    font-family: clamp(.7rem, 1.4vw, 1.4rem);
+    font-size: clamp(.85rem, 1.5vw, 1.7rem);
     font-family: var(--text-font);
     color: var(--text-color);
 }
@@ -298,7 +296,7 @@ main{
 /* ==============================Schedules ======================================= */
 .schedules{
     margin-top: 2rem;
-    margin-inline: clamp(.1rem, 2vw, 4rem);
+    padding-inline: clamp(1rem, 3vw, 4rem);
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -320,7 +318,6 @@ main{
 
 table{
     border-collapse: collapse;
-    text-align: center;
     caption-side: bottom;
 }
 
@@ -347,9 +344,7 @@ tbody tr:nth-child(even){
     background-color: rgb( from var(--accent-color) r g b /0.3);
 }
 
-tbody tr:nth-child(even) td{
-    color: var(--title-color);
-}
+
 
 td a{
     text-decoration: none;
@@ -362,18 +357,100 @@ td span{
     font-weight: 600;
 }
 
-td:nth-child(even){
-    border-inline: 1px dashed var(--text-color);
-}
-td:last-child{
-    border-right: none;
-}
+
 
 caption{
     font-size: smaller;
-    padding: 1rem;
+    padding: 1rem 1rem 4rem;
     font-family: var(--text-font);
     font-style: italic;
 }
 
 /* For phones because ig ot confused */
+thead{
+    display: none;
+}
+td{
+    display: block;
+    border-inline: 1px solid var(--text-color);
+    text-align: left;
+    padding-left: 2rem;
+}
+
+td:first-child{
+    padding-top: 2rem;
+    font-family: var(--title-font);
+    color: var(--title-color);
+    border-bottom: 1px solid var(--title-color);
+    font-size: clamp(.8rem, 1.7vw, 1.6rem);
+}
+
+td:last-child{
+    background-color: var(--title-color);
+    color: var(--accent-color2);
+}
+
+td:last-child span, td:last-child a{
+    color: var(--accent-color2);
+    border-color: var(--accent-color2);
+}
+
+
+@media screen and (min-width: 700px) {
+    
+    table{
+        text-align: center;
+        display: table; 
+    }
+    td{
+        border: none;
+        padding: 0;
+        text-align: center;
+        
+    }
+
+    td:first-child{
+        font-family: var(--text-font);
+        padding-block: .5rem;
+        border: none;
+        font-size: clamp(.7rem, 1.4vw, 1.4rem);
+    }
+
+    thead { 
+        display: table-header-group; 
+    }
+    tbody { 
+        display: table-row-group; 
+    }
+    tbody tr:nth-child(even) td{
+        color: var(--title-color);
+    }
+    td:nth-child(even){
+        border-inline: 1px dashed var(--text-color);
+    }
+    td:last-child{
+        border-right: none;
+        background-color: var(--bg-main-color);
+        font-weight: 100;
+        color: var(--text-color);
+    }
+    td:last-child span{
+        color: var(--title-color);
+    }
+
+    td:last-child a{
+        color: var(--title-color);
+        border-color: var(--title-color);
+    }
+
+    tr:nth-child(even) td:last-child{
+        background-color: rgb( from var(--accent-color) r g b /0);
+    }
+    .legend{
+        display: none;
+    }
+
+    tfoot { display: table-footer-group; }
+    tr    { display: table-row; }
+    th, td { display: table-cell; }
+}
