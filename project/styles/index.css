@@ -121,7 +121,6 @@
     padding: .8rem;
     font-size: clamp(.8rem, 1.5vw, 1.1rem);
     border-radius: 1rem;
-    font-size: clamp();
     font-family: var(--text-font);
 }
 
@@ -165,7 +164,7 @@
     bottom:0;
 }
 
-.product-recommend-section h3{
+.product-recommend-section h2{
     background-color: rgb(from var(--bg-main-color) r g b / 0.6);
     color: var(--text-color);
     font-size: clamp(1.3rem, 3vw, 4rem);

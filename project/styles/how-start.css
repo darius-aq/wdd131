@@ -32,7 +32,7 @@ main{
     padding: clamp(2rem, 3vw, 4rem);
 }
 
-.hero-gearup div h1{
+.hero-gearup div h2{
     font-size: clamp(1.3rem, 4vw, 2.5rem);
     font-family: var(--title-font);
 

@@ -122,6 +122,11 @@ nav li{
 nav li:hover{
     border-color: var(--accent-color2);
 }
+
+/* ========================================== Hero for some division==================== */
+
+
+
 /* =============Contact Sticky Button============= */
 
 .floating-contact{
