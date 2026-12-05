@@ -1,15 +1,4 @@
-/* ==**** ELIMINATE LATER ****=== */
-:root{
-    --header-color : rgb(43, 36, 34);
-    --bg-main-color: rgb(250, 247, 240);
-    --accent-color: rgb(229, 190, 0);
-    --accent-color2: rgb(252, 252, 252);
-    --text-color: rgb(54, 69, 79);
-    --title-color: rgb(126,37,21);
-    --title-font: "Cinzel", serif;
-    --text-font: "Open Sans", sans-serif;
-}
-/* >>><<<<<>>>><<<<>>>><<<<>>><<<>>>><<<>> */
+
 main{
     background-color: var(--bg-main-color);
     font-family: var(--text-font);
@@ -92,7 +81,7 @@ main > h2{
     background-color: rgb(from var(--accent-color) r g b/0.5);
     padding: 0.4rem 1.2rem;
     border-radius: 1rem;
-    color: var(--title-color);
+    color: rgb(0 0 0);
     border: 1px solid var(--title-color);
     white-space: wrap;
 }
