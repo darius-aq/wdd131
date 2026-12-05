@@ -67,35 +67,10 @@ main > h2{
 
 
 /* ------------- */
-
 .hero{
-    position: relative;
     display: none;
 }
 
-.hero-content{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    color: var(--accent-color2);
-    background-color: rgb(from var(--text-color) r g b / 0.4);
-    width: 100%;
-    height: 100%;
-}
-
-.hero-content h2{
-    font-size: clamp(1.3rem, 4vw, 4rem);
-    font-family: var(--title-font);
-}
-
-.hero-content p{
-    font-size: clamp(.74rem, 1.5vw, 2rem);
-}
 /*======================================== Filter Buttons============================================== */
 
 main > h2{
@@ -109,28 +84,11 @@ main > h2{
 
 .filter{
     display: none;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    box-shadow: 0 0 5px 1px rgb(from var(--text-color) r g b/0.5);
 }
 
 .displaying{
     display: grid;
     
-}
-
-.filter button{
-    border: none;
-    background-color: var(--bg-main-color);
-    border-bottom: 1px solid var(--title-color);
-    padding-block: 1rem;
-    font-size: clamp(.8rem, 1.5vw, 2rem);
-    font-family: var(--title-font);
-    color: var(--title-color);
-}
-
-.filter button:hover{
-    box-shadow: 0 0 4px 3px rgb(from var(--text-color) r g b/0.5);
-    z-index: 1;
 }
 
 

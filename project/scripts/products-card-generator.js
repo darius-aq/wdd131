@@ -268,7 +268,7 @@ const productResource = [rosins, violins, shoulderRests, strings]
 
 // ========================Online Resources =========================================
 
-const tunners = [
+const tuners = [
     {
         name: "&#127932; Musicca Tuner",
         type:"web",
@@ -354,7 +354,7 @@ const videoLessons = [
 ]
 
 
-const onlineResource = [tunners, learningPages, videoLessons];
+const onlineResource = [tuners, learningPages, videoLessons];
 // -------------------------------------------------------------------------------------
 
 
@@ -424,7 +424,7 @@ function displayOnlCards(object){
     let cardContent = 
     `<a target="_blank" href="${object.url}">
         <section>
-            <h3>${object.name}</h3>
+            <h3>→ ${object.name}</h3>
             <p>${object.author ? `<span>Author: </span>${object.author}`:""}</p>
             <div><p class="tags">${object.type}</p> <p class="tags">${object.content}</p></div>
         </section>
@@ -437,7 +437,7 @@ function displayProCards(object){
     let cardContent = 
     `<a target="_blank" href="${object.url}">
         <section>
-            <h3>${object.name}</h3>
+            <h3>→ ${object.name}</h3>
             <p><span>Brand: </span>${object.brand}</p>
             <p><span>Price: </span>${object.price}</p>
             <p><span>Store: </span>${object.store}</p>
@@ -486,8 +486,8 @@ function chooseFilter(button){
             return strings;
         case "shoulder rest":
             return shoulderRests;
-        case "tunners":
-            return tunners;
+        case "tuners":
+            return tuners;
         case "learning pages":
             return learningPages;
         case "video lessons":
