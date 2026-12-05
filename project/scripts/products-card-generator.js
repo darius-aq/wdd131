@@ -272,21 +272,25 @@ const tunners = [
     {
         name: "&#127932; Musicca Tuner",
         type:"web",
+        content:"tunner",
         url:"https://www.musicca.com/tuner",
     },
     {
         name: "&#127931; Violin Inspiration Tunner",
         type:"web",
+        content:"tunner",
         url:"https://violinspiration.com/free-online-violin-tuner-with-microphone-violin-tuning-notes/",
     },
     {
         name:"&#127925; Violin Tuner",
         type:"app",
+        content:"tunner",
         url:"https://play.google.com/store/apps/details?id=com.truestudio.violintuner&hl"
     },
     {
         name:"&#127929; insTuner Free - Chromatic Tuner",
         type:"app",
+        content:"tunner",
         url:"https://apps.apple.com/pe/app/instuner-free-chromatic-tuner/id603425027"
     }
 ];
@@ -295,21 +299,25 @@ const learningPages =[
     {
         name:"Tonebase Blog",
         type:"web",
+        content:"learning page",
         url:"https://www.tonebase.co/violin/blog"
     },
     {
         name:"The Violin Nation",
         type:"web",
+        content:"learning page",
         url:"https://www.theviolinnation.com/"
     },
     {
         name:"Violin Inspiration",
         type:"web",
+        content:"learning page",
         url:"https://violinspiration.com/"
     },
     {
         name:"Violin Lab",
         type:"web",
+        content:"learning page",
         url:"https://violinlab.com/"
     },
 ]
@@ -319,24 +327,28 @@ const videoLessons = [
         name:"Learn to Play the Violin-Free Youtube Violin Lessons",
         author:"Violin Lounge",
         type:"video",
+        content:"online course",
         url:"https://youtube.com/playlist?list=PLVBTuGvv2_iZG13XSIXJPLGSWENu6pn3s&si=kGw4fbj3E5nEDDJe"
     },
     {
         name:"How to Play Violin for COMPLETE BEGINNERS",
         author:"Oberlin Violin Studio",
         type:"video",
+        content:"online course",
         url:"https://youtube.com/playlist?list=PL2wD79edz2KYEme3UqNZ4EAgmpoBb9-Yb&si=Lp1H75MSgmAUV8Ww"
     },
     {
         name:"LEARN TO PLAY THE VIOLIN COMPLETE LESSONS 1-30",
         author:"The Online Piano & Violin Tutor",
         type:"video",
+        content:"online course",
         url:"https://youtube.com/playlist?list=PL6urkeK7KgD6z9rImgxwiqBYZVwq31zlg&si=koG8Eks-ROl5QKGM"
     },
     {
         name:"Violin Beginner Lessons",
         author:"Simon Streuff Violin-Education",
         type:"video",
+        content:"online course",
         url:"https://youtube.com/playlist?list=PLOIbCisFWFup3FhQ2j_t15IB3oEn7wVP7&si=RKthCiaUV9_gKJEx"
     }
 ]
@@ -354,25 +366,49 @@ const onlineSection = document.querySelector(".hero-online");
 const onlineButton = document.querySelector("#online");
 const productButton = document.querySelector("#product");
 
+const filterProdContainer = document.querySelector(".product-buttons");
+const filterOnlContainer = document.querySelector(".online-buttons");
+
+const allProductsFilter = document.querySelector(".product-buttons button:first-of-type")
+const allOnlineFilter = document.querySelector(".online-buttons button:first-of-type")
+
+
+const filterProducts = document.querySelectorAll(".product-buttons button");
+const filterOnline = document.querySelectorAll(".online-buttons button");
+
 
 defaultGenerate();
 
 onlineButton.addEventListener("click", defaultGenerate);
 
-productButton.addEventListener("click", ()=>{
-    productSection.classList.add("displaying");
-    onlineSection.classList.remove("displaying");
-    generateCardsData(productResource, displayProCards);
-})
-
-
-
-
 function defaultGenerate(){
-    productSection.classList.add("displaying");
-    onlineSection.classList.remove("displaying");
+    onlineButton.classList.add("filter-active");
+    productButton.classList.remove("filter-active");
+    
+    onlineSection.classList.add("displaying");
+    filterOnlContainer.classList.add("displaying");
+    
+    productSection.classList.remove("displaying");
+    filterProdContainer.classList.remove("displaying");
     generateCardsData(onlineResource, displayOnlCards);
-}
+    activeFilter(allOnlineFilter);
+}    
+
+
+productButton.addEventListener("click", ()=>{
+    onlineButton.classList.remove("filter-active");
+    productButton.classList.add("filter-active");
+    
+    productSection.classList.add("displaying");
+    filterProdContainer.classList.add("displaying");
+
+    onlineSection.classList.remove("displaying");
+    filterOnlContainer.classList.remove("displaying");
+    generateCardsData(productResource, displayProCards);
+    activeFilter(allProductsFilter);
+})    
+
+
 
 
 function generateCardsData(list, generationMode){
@@ -380,19 +416,21 @@ function generateCardsData(list, generationMode){
     list.forEach((products) => {
         products.forEach((element)=>{
             generationMode(element)
-        });
-    })
-}
+        });    
+    })    
+}    
 
 function displayOnlCards(object){
     let cardContent = 
     `<a target="_blank" href="${object.url}">
-        <h3>${object.name}</h3>
-        <p>${object.author || ""}</p>
-        <p class="tags">${object.type}</p>
-    </a>`
+        <section>
+            <h3>${object.name}</h3>
+            <p>${object.author ? `<span>Author: </span>${object.author}`:""}</p>
+            <div><p class="tags">${object.type}</p> <p class="tags">${object.content}</p></div>
+        </section>
+    </a>`    
     resourceContainer.innerHTML += cardContent
-}
+}    
 
 
 function displayProCards(object){
@@ -400,19 +438,18 @@ function displayProCards(object){
     `<a target="_blank" href="${object.url}">
         <section>
             <h3>${object.name}</h3>
-            <p><span>Brand: <span>${object.brand}</p>
-            <p><span>Price: <span>${object.price}</p>
-            <p><span>Store: <span>${object.store}</p>
-            <p><span>Details: <span>${object.formula}</p>
+            <p><span>Brand: </span>${object.brand}</p>
+            <p><span>Price: </span>${object.price}</p>
+            <p><span>Store: </span>${object.store}</p>
+            <p><span>Details: </span>${object.formula}</p>
             <p class="tags">${object.tag}</p>
-        </section>
-    </a>`;
+        </section>    
+    </a>`;    
     resourceContainer.innerHTML += cardContent;
-}
+}    
 // ==================================================================
 
-const filterProducts = document.querySelectorAll(".product-buttons button");
-const filterOnline = document.querySelectorAll(".online-buttons button");
+
 
 filterProducts.forEach(button => {
     button.addEventListener("click", () =>{
@@ -439,28 +476,39 @@ filterOnline.forEach(button => {
 
 function chooseFilter(button){
     const filterName = button.textContent.trim().toLowerCase();
-    if ( filterName == "all"){
-        return "all"
+    activeFilter(button);
+    switch(filterName) {
+        case "violins":
+            return violins;
+        case "rosin":   
+            return rosins;
+        case "strings":
+            return strings;
+        case "shoulder rest":
+            return shoulderRests;
+        case "tunners":
+            return tunners;
+        case "learning pages":
+            return learningPages;
+        case "video lessons":
+            return videoLessons;
+        default:
+            return "all"
     }
-    if (filterName == "violins"){
-        return violins
-    }
-    if (filterName == "rosin"){
-        return rosins
-    }
-    if (filterName == "strings"){
-        return strings
-    }
-    if (filterName == "shoulder rest"){
-        return shoulderRests
-    }
-    if (filterName == "tunners"){
-        return tunners
-    }
-    if (filterName == "learning page"){
-        return learningPages
-    }
-    if (filterName == "video lessons"){
-        return videoLessons
-    }
+}
+
+// ====================================Clicked button ==============================
+
+function activeFilter(activeButton){
+    activeButton.classList.add("filter-active")
+    filterOnline.forEach(button => {
+        if(button != activeButton){
+            button.classList.remove("filter-active");
+        }
+    })
+    filterProducts.forEach(button => {
+        if(button != activeButton){
+            button.classList.remove("filter-active");
+        }
+    })
 }

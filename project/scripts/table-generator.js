@@ -15,7 +15,7 @@ const schedulesAvailable = [
         month: "December",
         host: "Marcus Vance",
         location: null,
-        url: "https://example.com"
+        url: "https://www.zoom.com/"
     },
     {
         time: "02:00 PM - 03:30 PM",
@@ -23,7 +23,7 @@ const schedulesAvailable = [
         month: "December",
         host: "Sofia Mendoza",
         location: "Auditorium B",
-        url: "https://example.com"
+        url: "https://www.zoom.com/"
     },
     {
         time: "10:00 AM - 11:00 AM",
@@ -31,7 +31,7 @@ const schedulesAvailable = [
         month: "December",
         host: "David Chen",
         location: null,
-        url: "https://example.com"
+        url: "https://www.zoom.com/"
     },
     {
         time: "04:00 PM - 05:00 PM",
@@ -47,7 +47,7 @@ const schedulesAvailable = [
         month: "December",
         host: "Julian Mercer",
         location: null,
-        url: "https://example.com"
+        url: "https://www.zoom.com/"
     }
 ]
 

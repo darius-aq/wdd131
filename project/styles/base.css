@@ -260,6 +260,7 @@ footer h2{
     display: none;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     margin-top: 2rem;
     border: 1px solid var(--bg-main-color);
     padding: 1.3rem .6rem;
@@ -268,7 +269,7 @@ footer h2{
     font-size: clamp(1rem, 3vw, 1.2rem);
     text-align: center;
 }
-.thanks-message p{
+div.thanks-message p{
     margin-top: 2rem ;
     font-size: clamp(.8rem, 1.4vw, 1.5rem);
     text-align: center;
@@ -277,16 +278,20 @@ footer h2{
     color: var(--bg-main-color);
 }
 
-.thanks-message a{
+div.thanks-message a{
+    align-self: center;
     text-decoration: none;
     margin-top: 1.5rem;
     min-height: 44px;
+    padding-block: .2rem;
     padding-inline: .8rem;
     border-radius: 1rem;
     background-color: var(--accent-color);
+    font-family: var(--text-font);
+    color: black;
 }
 
-.thanks-message button:hover{
+div.thanks-message a:hover{
     box-shadow: 0 0 5px 1px rgb(from var(--accent-color) r g b / 0.6);
 }
 /* toggle for thanks message */
