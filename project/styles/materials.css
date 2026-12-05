@@ -152,7 +152,7 @@ button.filter-active{
     background-color: rgb(from var(--accent-color) r g b/0.5);
     padding: 0.4rem 1.2rem;
     border-radius: 1rem;
-    color: var(--title-color);
+    color: rgb(0 0 0);
     border: 1px solid var(--title-color);
     white-space: nowrap;
 }

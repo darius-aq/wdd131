@@ -45,7 +45,7 @@ function createCards(article){
         <p class="article-data">${article.author} ${article.date}</p>
         <p>${article.summary}</p>
     </div>
-    <a target="_blank" href="${article.url}">Read More</a>
+    <a target="_blank" href="${article.url}">Read this Article</a>
     </article>`; 
 
     return articleCard;
